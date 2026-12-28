@@ -1,0 +1,14 @@
+{
+  "duration": 9,
+  "sources": {"main": 6.8},
+  "takes": {
+    "A": {"source": ["main", 0.15, 1.8], "role": "Phóng viên", "text": "Quảng trường nghe rõ chứ?"},
+    "C": {"source": ["main", 2.1, 4.1], "role": "Trê", "text": "Họ nghe rõ lắm."},
+    "B": {"source": ["main", 4.5, 6.65], "role": "Người lạ", "text": "Chuyện này chỉ hai ta biết."}
+  },
+  "play": [
+    {"take": "A", "at": [0.25, 1.9], "mode": "off", "mouth": null},
+    {"take": "B", "at": [3.2, 5.35], "mode": "on", "mouth": "Người lạ"},
+    {"take": "C", "at": [6.8, 8.8], "mode": "on", "mouth": "Trê"}
+  ]
+}

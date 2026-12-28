@@ -1,0 +1,13 @@
+# Chỉ quản lý tài liệu, skill và ví dụ được chọn.
+*
+!*/
+!/.gitignore
+!/README.md
+!/AGENTS.md
+!/.agents/skills/dtm-*/SKILL.md
+!/.agents/skills/dtm-*/references/*.md
+!/.agents/skills/dtm-*/scripts/*.py
+!/.agents/skills/dtm-voice/assets/demo.json
+**/__pycache__/
+**/.work/
+**/.env*
