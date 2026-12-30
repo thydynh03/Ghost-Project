@@ -1,0 +1,54 @@
+[
+  {
+    "name": "Lời hứa",
+    "seconds": 2,
+    "action": "promise",
+    "face": 0,
+    "camera": "wide",
+    "bg": "market",
+    "actor": "Noah",
+    "npc": "walk",
+    "prop": "candy",
+    "fx": "pop",
+    "line": "Mai anh trả em hai viên."
+  },
+  {
+    "name": "Trang sổ",
+    "seconds": 2,
+    "action": "raise_sign",
+    "face": 17,
+    "camera": "medium",
+    "bg": "market",
+    "actor": "Red",
+    "npc": "idle",
+    "prop": "ledger",
+    "fx": "paper",
+    "line": "Anh hứa rồi nhé."
+  },
+  {
+    "name": "Chột dạ",
+    "seconds": 2,
+    "action": "read_bill",
+    "face": 3,
+    "camera": "crash",
+    "bg": "market",
+    "actor": "Noah",
+    "npc": "idle",
+    "prop": "none",
+    "fx": "none",
+    "line": "Khoan… Em ghi từ bao giờ?"
+  },
+  {
+    "name": "Điểm danh",
+    "seconds": 2,
+    "action": "point_sky",
+    "face": 13,
+    "camera": "push",
+    "bg": "night",
+    "actor": "Red",
+    "npc": "panic",
+    "prop": "none",
+    "fx": "scan",
+    "line": "Anh Noah!"
+  }
+]

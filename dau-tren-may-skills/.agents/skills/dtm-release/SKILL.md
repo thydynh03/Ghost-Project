@@ -39,3 +39,4 @@ Công cụ đọc tại máy, kiểm tra cấu hình MP4 dọc, số khung, th�
 - Tách nút xem và nút tải. Link MP4 trực tiếp có thể mở trình phát tùy trình duyệt. Chỉ xác nhận tự tải khi có kiểm chứng.
 - Drive dùng một thư mục mỗi phim trong kho đã chọn. Đối chiếu tài khoản, tên và ID trước khi thay tệp. Nếu phải giữ liên kết, cập nhật phiên bản của đúng tệp cũ, kiểm tra ID và quyền sau cập nhật. Không mở rộng quyền cả kho chỉ để chia sẻ một phim.
 - Nếu kết nối đứt khi đăng, tra trạng thái và so phiên bản trước khi tạo lại. Với link công khai, kiểm tra nội dung thật và kích thước thay vì chỉ nhìn mã HTTP. Ghi rõ nếu mới kiểm tra trên máy tính.
+Với master ngang dùng --width 1920 --height 1080. Bỏ --height sẽ giữ kiểm tra khung dọc. Kiểm bìa ngang riêng vì --cover dành cho bìa dọc.

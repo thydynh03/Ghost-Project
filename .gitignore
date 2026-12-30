@@ -1,0 +1,11 @@
+**/.work/
+**/__pycache__/
+**/.venv/
+**/.env*
+**/.runtime/
+**/*.blend*
+**/*.mp4
+**/*.wav
+**/*.mp3
+projects/*/private/
+projects/*/studio/shots*.json

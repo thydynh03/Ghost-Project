@@ -5,6 +5,8 @@ description: Lên shot list, dựng và sửa hoạt hình 3D nhân vật khối
 
 # Dựng theo hành động và góc nhìn
 
+Khi tạo hình hoặc khả năng diễn chưa ổn, dùng `dtm-lookdev` để kiểm một mẫu hành động trước. Ảnh concept, clip thử và model/rig thật là các loại bằng chứng khác nhau; không dùng hiệu ứng hoặc render dài để thay bước kiểm nhân vật.
+
 ## Từ kịch bản sang cảnh
 
 - Chọn công cụ theo dự án có sẵn. Đọc ghi chú và lệnh dựng của chính bộ phim. Với Panda3D, tách môi trường, nhân vật, biểu cảm, lịch cảnh, camera và lớp chữ. Với Studio, kiểm tra đúng bản đồ và cảnh chạy thực tế. Dùng tài sản nguyên bản hoặc được phép.
@@ -28,3 +30,7 @@ description: Lên shot list, dựng và sửa hoạt hình 3D nhân vật khối
 ## Duyệt trước render dài
 
 Xem [các ca kiểm tra thực tế](references/kiem-canh.md). Dựng thử đoạn khó nhất ở tốc độ thật. Xem khung ngay trước, đúng và sau mỗi điểm cắt, thêm giữa từng chuyển động nhanh. So sánh dựng riêng một khung với cùng khung khi chạy liên tục. Lưu mốc, lỗi, thay đổi và bằng chứng sau sửa. Duyệt từng cảnh rồi xem liền mạch để phát hiện mất nhịp hoặc thông tin bị lặp.
+
+## Chọn góc máy
+
+Khi chọn hoặc thay góc, dùng [dtm-camera-grammar](../dtm-camera-grammar/SKILL.md) để đối chiếu mục đích, hướng nhìn và phương án giữ máy tĩnh trước khi dựng.

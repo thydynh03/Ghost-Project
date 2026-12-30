@@ -1,4 +1,4 @@
-"""Check local vertical CFR MP4 and optional delivery files, without extraction."""
+"""Check local CFR MP4 and optional delivery files, without extraction."""
 import argparse
 import hashlib
 import json
@@ -55,8 +55,8 @@ def check(opts):
     audio = next(t for t in tracks if t["codec_type"] == "audio")
     require(video["codec_name"] == "h264" and video["pix_fmt"] == "yuv420p"
             and audio["codec_name"] == "aac", "Cần H.264 yuv420p và AAC")
-    require(video["width"] == width and video["height"] * 9 == width * 16,
-            "Sai kích thước dọc 9:16")
+    require(video["width"] == width and (video["height"] == opts.height if opts.height else video["height"] * 9 == width * 16),
+            "Sai kích thước khung hình")
     require(Fraction(video["avg_frame_rate"]) == fps, "Sai fps trung bình")
     frames = int(video["nb_frames"])
     require(frames == round(seconds * fps), f"Số khung khác dự kiến, thực tế {frames}")
@@ -86,6 +86,7 @@ def check(opts):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("movie", type=Path)
+    parser.add_argument("--height", type=int, help="Explicit height, default portrait 9:16")
     parser.add_argument("--width", type=int, required=True)
     parser.add_argument("--fps", type=int, required=True)
     parser.add_argument("--seconds", type=float, required=True)

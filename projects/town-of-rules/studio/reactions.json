@@ -1,0 +1,142 @@
+[
+  {
+    "id": 0,
+    "title": "Đắc ý",
+    "trigger": "Biết mình đang thắng, nhếch mép trước khi khoe.",
+    "acting": "Giữ đến khi đối thủ đáp lại. Không dùng khi chưa hiểu nguy hiểm.",
+    "status": "V5 đã duyệt"
+  },
+  {
+    "id": 1,
+    "title": "Nghi ngờ",
+    "trigger": "Nghe một câu vô lý, liếc ngang tìm bằng chứng.",
+    "acting": "Quay đầu chậm về phía nguồn tin. Dừng khi có câu trả lời.",
+    "status": "V5 đã duyệt"
+  },
+  {
+    "id": 2,
+    "title": "Co rúm",
+    "trigger": "Giật mình vì sắp va chạm. Mắt nhắm chặt, miệng méo.",
+    "acting": "Dùng vài khung trước va chạm, không thay cho chớp mắt.",
+    "status": "V5 đã duyệt"
+  },
+  {
+    "id": 3,
+    "title": "Sốc đứng hình",
+    "trigger": "Phát hiện điều không thể xảy ra. Mắt tròn, miệng há.",
+    "acting": "Khựng cả vai rồi mới lùi. Không dùng chỉ vì người kể nhấn giọng.",
+    "status": "V5 đã duyệt"
+  },
+  {
+    "id": 4,
+    "title": "Hoảng loạn",
+    "trigger": "Nguy hiểm đã áp sát, đảo mắt tìm lối thoát.",
+    "acting": "Chạy hoặc lùi. Kết thúc khi thoát hoặc bị chặn.",
+    "status": "V5 đã duyệt"
+  },
+  {
+    "id": 5,
+    "title": "Hét thất thanh",
+    "trigger": "Bị tấn công hoặc bất lực đến mức bật khóc.",
+    "acting": "Khớp tiếng hét hay cú bật người. Không đặt dưới lời thì thầm.",
+    "status": "V5 đã duyệt"
+  },
+  {
+    "id": 6,
+    "title": "Choáng A",
+    "trigger": "Vừa va đập, mắt xoắn, lưỡi thè lệch.",
+    "acting": "Chỉ dùng sau mất thăng bằng hoặc cú đập hài.",
+    "status": "V5 đã duyệt"
+  },
+  {
+    "id": 7,
+    "title": "Choáng B",
+    "trigger": "Dư chấn của A, tròng và lưỡi đổi pha.",
+    "acting": "Cùng một cảm xúc với 06. Dừng khi nhân vật đứng vững.",
+    "status": "V5 đã duyệt"
+  },
+  {
+    "id": 8,
+    "title": "Cười trừ",
+    "trigger": "Vừa bị bắt quả tang, nhắm mắt nhe răng.",
+    "acting": "Nhún vai che ngượng. Giữ đến khi có người phản ứng.",
+    "status": "V5 đã duyệt"
+  },
+  {
+    "id": 9,
+    "title": "Cười gượng dò ý",
+    "trigger": "Giả vờ ổn nhưng vẫn liếc sang người đối diện.",
+    "acting": "Dùng khi chờ bị phát hiện. Không tự động nối sau 08.",
+    "status": "V5 đã duyệt"
+  },
+  {
+    "id": 10,
+    "title": "Nhẹ nhõm",
+    "trigger": "Nguy hiểm đã qua, mỉm cười nhắm mắt.",
+    "acting": "Hạ vai, thở ra. Chỉ dùng khi đã có tín hiệu an toàn.",
+    "status": "V5 đã duyệt"
+  },
+  {
+    "id": 11,
+    "title": "Mếu máo",
+    "trigger": "Vừa bị bỏ rơi hoặc đang năn nỉ, mắt ướt.",
+    "acting": "Giữ qua khoảng im lặng. Không dùng làm dấu kết mọi cảnh.",
+    "status": "V5 đã duyệt"
+  },
+  {
+    "id": 12,
+    "title": "Bình thường",
+    "trigger": "Chưa biết có chuyện, mắt mở vừa, môi khép.",
+    "acting": "Để khán giả nhìn bối cảnh. Giữ cho tới tín hiệu đầu tiên.",
+    "status": "Thử nghiệm"
+  },
+  {
+    "id": 13,
+    "title": "Cảnh giác",
+    "trigger": "Đèn chuyển đỏ hoặc nghe âm thanh lạ. Đồng tử thu nhỏ.",
+    "acting": "Liếc tìm nguồn rồi đứng yên. Chưa thấy hiểm họa thì chưa hét.",
+    "status": "Thử nghiệm"
+  },
+  {
+    "id": 14,
+    "title": "Nén sợ",
+    "trigger": "Đã biết mình có thể bị phát hiện, nhìn thấp, môi mím.",
+    "acting": "Hạ đầu, giữ im qua lời cảnh báo. Chỉ đổi khi nguy hiểm thay đổi.",
+    "status": "Thử nghiệm"
+  },
+  {
+    "id": 15,
+    "title": "Né theo phản xạ",
+    "trigger": "Ánh chói quét tới hoặc có người quát phải né.",
+    "acting": "Nhắm mắt cùng lúc giơ tay. Mở khi tay đã chắn.",
+    "status": "Thử nghiệm"
+  },
+  {
+    "id": 16,
+    "title": "Tỉnh bơ",
+    "trigger": "Nghe trò đùa nhạt, mắt hờ, môi ngang.",
+    "acting": "Giữ im một nhịp để người kia tự ngượng.",
+    "status": "Thử nghiệm"
+  },
+  {
+    "id": 17,
+    "title": "Cười đểu",
+    "trigger": "Đã nhận ra sơ hở và sắp chọc lại.",
+    "acting": "Nghiêng đầu về đối phương, ngừng khi bị phản đòn.",
+    "status": "Thử nghiệm"
+  },
+  {
+    "id": 18,
+    "title": "Quyết tâm",
+    "trigger": "Chọn làm điều khó dù biết rủi ro, mày hạ.",
+    "acting": "Chuyển trọng tâm về phía trước rồi hành động.",
+    "status": "Thử nghiệm"
+  },
+  {
+    "id": 19,
+    "title": "Cắn răng",
+    "trigger": "Đang gồng sức hoặc cố giữ một vật nặng.",
+    "acting": "Khớp lực tay. Thả khi lực cản biến mất.",
+    "status": "Thử nghiệm"
+  }
+]
